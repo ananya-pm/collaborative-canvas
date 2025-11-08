@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Collaborative Canvas - Full</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="toolbar">
+      <div>
+        <label>Tool:
+          <select id="tool">
+            <option value="brush">Brush</option>
+            <option value="eraser">Eraser</option>
+          </select>
+        </label>
+      </div>
+
+      <div>
+        <label>Color: <input type="color" id="color" value="#000000"></label>
+      </div>
+
+      <div>
+        <label>Size: <input type="range" id="size" min="1" max="40" value="4"></label>
+      </div>
+
+      <button id="undo">Undo</button>
+      <button id="redo">Redo</button>
+      <button id="clear">Clear</button>
+      <span id="status">Connecting...</span>
+    </div>
+
+    <div id="canvasWrap">
+      <canvas id="canvas"></canvas>
+      <div id="cursors"></div>
+    </div>
+
+    <div id="sidebar">
+      <h3>Users</h3>
+      <ul id="users"></ul>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
